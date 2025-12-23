@@ -1,0 +1,14 @@
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\bin\Debug\net9.0\RemovedorDeArquivosDuplicados.exe
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\bin\Debug\net9.0\RemovedorDeArquivosDuplicados.deps.json
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\bin\Debug\net9.0\RemovedorDeArquivosDuplicados.runtimeconfig.json
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\bin\Debug\net9.0\RemovedorDeArquivosDuplicados.dll
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\bin\Debug\net9.0\RemovedorDeArquivosDuplicados.pdb
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\obj\Debug\net9.0\RemovedorDeArquivosDuplicados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\obj\Debug\net9.0\RemovedorDeArquivosDuplicados.AssemblyInfoInputs.cache
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\obj\Debug\net9.0\RemovedorDeArquivosDuplicados.AssemblyInfo.cs
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\obj\Debug\net9.0\RemovedorDeArquivosDuplicados.csproj.CoreCompileInputs.cache
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\obj\Debug\net9.0\RemovedorDeArquivosDuplicados.dll
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\obj\Debug\net9.0\refint\RemovedorDeArquivosDuplicados.dll
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\obj\Debug\net9.0\RemovedorDeArquivosDuplicados.pdb
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\obj\Debug\net9.0\RemovedorDeArquivosDuplicados.genruntimeconfig.cache
+C:\Users\Felipe\Desktop\Projetos\Treino\HomeTeste\RemovedorDeArquivosDuplicados\obj\Debug\net9.0\ref\RemovedorDeArquivosDuplicados.dll
